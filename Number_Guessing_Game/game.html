@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUESS THE NUMBER</title>
+</head>
+<body style ="text-align:center; font-family:'Courier New', Courier, monospace; background-color:rgb(235, 164, 79); min-height: 100vh; color: #000000;">
+    <div style = "width: 400px;height:400px; margin:200px auto; padding:30px; background-color: rgb(226, 213, 213); border: 2px solid black;border-radius: 15px; text-align: center; box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);">
+    <h2>GUESS THE NUMBER</h2>
+    <button onclick ="newGame()" style="float: left; background-color: rgb(255, 0, 0); height: 30px; ">New Game</button>
+    <div id="secretBox" style="width: 120px; height:120px; background-color: gold;  border-radius: 15px; box-shadow: 0 4px 10px gray; font-size: 60px; font-weight: bold; display: flex; justify-content: center; align-items: center; margin: 90px auto; margin-bottom:40px;">?</div>
+    <p style="margin: top 20px; font-weight:bold;">Guess:
+        <input type="number" id="guessInput" min="1" max="100">
+        <button onclick="checkGuess() " style="background-color: rgb(165, 220, 243); height:20px ">Submit</button>
+    </p>
+    <h3 id="message"></h3>
+    <h3 id="attempts" style="margin-top: 30px">Attempts Left: 7</h3>
+    <script src="script.js"></script>
+</body>
+</html>
